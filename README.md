@@ -124,7 +124,7 @@ community-polling-app-mern/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ajinkya029/Community_Polling_App.git
+git clone https://github.com/ajinkya029/community-polling-app-mern.git
 
 cd community-polling-app-mern
 ```
